@@ -1,5 +1,6 @@
 # really-bad-citoc-scraper
 Downloads your ciToc PDFs. Written by vibes. Tested by hope. Maintained by denial.
+This can really only be used for ciToc. If you do not know what that is, you are in the wrong place.
 
 # Really Bad CITOC Scraper
 
